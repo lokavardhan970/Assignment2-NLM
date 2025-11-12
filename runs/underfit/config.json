@@ -1,0 +1,19 @@
+{
+  "data": "data/dataset.txt",
+  "out_dir": "runs/underfit",
+  "epochs": 5,
+  "batch_size": 128,
+  "block_size": 64,
+  "embed_dim": 32,
+  "hidden_size": 64,
+  "num_layers": 1,
+  "dropout": 0.0,
+  "lr": 0.001,
+  "weight_decay": 0.0,
+  "grad_clip": 1.0,
+  "val_ratio": 0.1,
+  "seed": 42,
+  "cpu": false,
+  "train_chars": null,
+  "preset": "underfit"
+}

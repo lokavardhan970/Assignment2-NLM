@@ -1,0 +1,2 @@
+final_val_loss: 1.726566
+final_val_perplexity: 5.621320
